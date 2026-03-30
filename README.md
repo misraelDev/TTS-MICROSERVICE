@@ -59,3 +59,23 @@ curl -X POST http://localhost:8001/tts \
   --output out.wav
 ```
 
+## Docker
+
+### Build
+
+Desde `C:\Users\misra\Documents\LUCIA\TTS-MICROSERVICE`:
+
+```bash
+docker build -t lucia-tts-microservice -f Dockerfile .
+```
+
+### Run
+
+Montando una carpeta local `./voices` dentro del contenedor en `/app/audio_prompts`:
+
+```bash
+docker run --rm -p 8001:8001 ^
+  -v "%CD%\voices":/app/audio_prompts ^
+  lucia-tts-microservice
+```
+

@@ -1,0 +1,11 @@
+__pycache__/
+.venv/
+.git/
+.gitignore
+*.pyc
+*.pyo
+*.pyd
+*.wav
+out.wav
+*.log
+
